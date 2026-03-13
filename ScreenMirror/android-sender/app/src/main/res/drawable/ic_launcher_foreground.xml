@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone icon for Screen Mirror -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,28h28c2.2,0 4,1.8 4,4v44c0,2.2 -1.8,4 -4,4h-28c-2.2,0 -4,-1.8 -4,-4v-44c0,-2.2 1.8,-4 4,-4zM42,34h24v36h-24zM54,74a2,2 0,1 0,0 -4a2,2 0,1 0,0 4z"/>
+    <!-- Streaming arrow -->
+    <path
+        android:pathData="M62,48l10,-10M72,38h-7M72,38v7"
+        android:strokeWidth="2.5"
+        android:strokeColor="#BBDEFB"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+</vector>
